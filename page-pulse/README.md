@@ -177,14 +177,6 @@ Simple uptime check for deployment platforms.
 3. Framework preset: Vite. Build command: `npm run build`. Output directory: `dist`.
 4. Add environment variable `VITE_API_BASE_URL` pointing to your deployed Render backend, e.g. `https://page-pulse-api.onrender.com/api`.
 
-## 🖼 Screenshots
 
-> _Add screenshots here after deploying — landing page, loading state, and results view._
-
-| Landing | Loading | Results |
-|---------|---------|---------|
-| `screenshots/landing.png` | `screenshots/loading.png` | `screenshots/results.png` |
-
-## 📄 License
 
 MIT — built for the Digital Heroes internship training task.
